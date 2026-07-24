@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  background-color: white;
+  align-items: center;
+  padding: 16px 8%;
+}
+ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+a {
+  text-decoration: none;
+  color: black;
+}
+.btn1 {
+  padding: 10px 18px;
+  border-radius: 8px;
+  background-color: #1d4ed8;
+  color: white;
+  border: none;
+}
+/* header start */
+header {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("./assets/banner.jpg");
+  height: 90vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: grid;
+  justify-content: center;
+
+}
+.header-content{
+   color: white;
+   text-align: center;
+}
+.header-content button{
+    width: 20%;
+    /* margin-left: 40%; */
+    padding: 12px 8px;
+    background-color: blue;
+    border-radius: 8px;
+    color: white;
+    border: none;
+  
+}
+/* header end */
+/* meet the speaker start */
+.sec-1{
+   padding: 80px 8%;
+}
+.speaker{
+  text-align: center;
+}
+.card-container{
+    display: grid; 
+    grid-template-columns: repeat(2,2fr);
+    gap: 25px;
+    margin-top: 70px;
+}
+.card-container .card{
+    background-color: white;
+    text-align: left;
+    padding: 25px;
+    border-radius: 12px;
+}
+.card img{
+    width: 100%;
+    height: 100%;
+    padding-bottom: 12px;
+    object-fit: cover;
+}
+/* meet the speaker end */
+/* secure your post start*/
+.description{
+  text-align: center;
+}
+.card-section{
+   display: grid; 
+   grid-template-columns: repeat(3,1fr);
+   gap: 25px;
+   margin-top: 70px;
+   
+}
+.sec-2{
+  padding: 50px 8%;
+}
+.spot{
+  display: grid;
+  justify-content: space-evenly;
+}
+/* secure your post end */
+/* footer start */
+footer{
+  background-color: #0D1B2A;
+}
+.footer-class{
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 8%;
+  color: white;
+}
